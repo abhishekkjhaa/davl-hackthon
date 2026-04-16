@@ -1,0 +1,170 @@
+🚀 QUICK START GUIDE
+
+Your Retail Sales Forecasting Platform is ready!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: INSTALL DEPENDENCIES (5 minutes)
+
+Windows:
+┌─────────────────────────────────────────┐
+│ python -m venv venv                     │
+│ venv\Scripts\activate                   │
+│ pip install -r requirements.txt         │
+│                                         │
+│ cd frontend                             │
+│ npm install                             │
+│ cd ..                                   │
+└─────────────────────────────────────────┘
+
+macOS/Linux:
+┌─────────────────────────────────────────┐
+│ python3 -m venv venv                    │
+│ source venv/bin/activate                │
+│ pip install -r requirements.txt         │
+│                                         │
+│ cd frontend                             │
+│ npm install                             │
+│ cd ..                                   │
+└─────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: START THE APPLICATION (3 minutes)
+
+Open TWO terminals side by side:
+
+TERMINAL 1 (Backend):
+┌─────────────────────────────────────────┐
+│ cd backend                              │
+│ python main.py                          │
+│                                         │
+│ ✓ Running at http://localhost:8000     │
+│ ✓ API docs at http://localhost:8000/docs│
+└─────────────────────────────────────────┘
+
+TERMINAL 2 (Frontend):
+┌─────────────────────────────────────────┐
+│ cd frontend                             │
+│ npm run dev                             │
+│                                         │
+│ ✓ Running at http://localhost:5173    │
+└─────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: USE THE APPLICATION
+
+✅ Open http://localhost:5173 in your browser
+✅ Upload sample data: data/sample_sales_data.csv
+✅ Follow the 5-step workflow:
+   1️⃣  Upload → 2️⃣  Overview → 3️⃣  Preprocess → 4️⃣  Train → 5️⃣  Results
+✅ View auto-generated insights and recommendations
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TESTING (Optional)
+
+Run the full pipeline test:
+┌─────────────────────────────────────────┐
+│ python test_pipeline.py                 │
+│                                         │
+│ Tests all API endpoints automatically   │
+└─────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FEATURES INCLUDED
+
+✅ Automatic data schema detection
+✅ Smart data preprocessing
+✅ Advanced feature engineering (21+ features)
+✅ XGBoost + Linear Regression models
+✅ Sales forecasting (up to 365 days)
+✅ Auto-generated insights
+   • Trend analysis
+   • Seasonality detection
+   • Volatility assessment
+   • Peak period identification
+✅ Business recommendations
+✅ Beautiful responsive UI
+✅ Real-time processing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DOCUMENTATION
+
+📖 README.md           - Comprehensive guide
+📗 SETUP_GUIDE.md     - Detailed setup instructions
+📕 FEATURES.md        - Feature documentation
+📔 API_RESPONSES.md   - API examples with cURL
+📓 PROJECT_SUMMARY.md - Complete project overview
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE DATA
+
+Already provided: data/sample_sales_data.csv
+- 100 rows of retail sales data
+- Includes: date, sales, store, product, promotion
+- Ready to upload and analyze
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TROUBLESHOOTING
+
+Port 8000 in use?
+  Windows: netstat -ano | findstr :8000 → taskkill /PID <PID> /F
+  Mac/Linux: lsof -i :8000 → kill -9 <PID>
+
+Python not found?
+  Download from https://www.python.org/ (add to PATH)
+
+npm not found?
+  Download Node.js from https://nodejs.org/
+
+API Connection Error?
+  ✓ Check backend is running (Terminal 1)
+  ✓ Check http://localhost:8000/health returns {"status": "healthy"}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT HAPPENS WHEN YOU UPLOAD DATA?
+
+1. System auto-detects schema (date, target, categories)
+2. Data is automatically cleaned and preprocessed
+3. 21+ features are engineered automatically
+4. XGBoost and Linear Regression models are trained
+5. Model performance metrics are calculated
+6. Sales forecasts are generated
+7. Insights are auto-extracted:
+   ✓ Trend (uptrend/downtrend/stable)
+   ✓ Weekly & monthly patterns
+   ✓ Volatility assessment
+   ✓ Peak period analysis
+8. Business recommendations are created
+
+All automatically! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+READY TO GET STARTED?
+
+1. Follow STEP 1 above (install dependencies)
+2. Follow STEP 2 above (start both servers)
+3. Open http://localhost:5173 in your browser
+4. Upload data/sample_sales_data.csv
+5. Explore the platform!
+
+Enjoy building with Retail Sales Forecasting Platform! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? Check the documentation files:
+• SETUP_GUIDE.md for detailed setup
+• README.md for comprehensive documentation
+• FEATURES.md for feature details
+• API_RESPONSES.md for API examples
+
+Version: 1.0.0
+Status: Production Ready ✅

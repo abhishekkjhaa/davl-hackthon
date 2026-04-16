@@ -1,0 +1,100 @@
+.file-upload-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px;
+  padding: 20px;
+}
+
+.upload-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.upload-card h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.upload-card > p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.drag-drop-area {
+  border: 3px dashed #667eea;
+  border-radius: 12px;
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8f9ff;
+  transition: all 0.3s ease;
+  margin-bottom: 30px;
+}
+
+.drag-drop-area.active {
+  background: #e8ebff;
+  border-color: #5568d3;
+}
+
+.upload-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.drag-drop-area h3 {
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.drag-drop-area p {
+  color: #666;
+  margin: 10px 0;
+}
+
+.file-input-label {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.file-input-label input {
+  display: none;
+}
+
+.file-info {
+  font-size: 0.9rem;
+  color: #999;
+  margin-top: 15px;
+}
+
+.requirements {
+  background: #f0f9ff;
+  border-left: 4px solid #667eea;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.requirements h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+.requirements ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.requirements li {
+  color: #666;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.requirements li:last-child {
+  border-bottom: none;
+}
